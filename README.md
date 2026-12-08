@@ -142,7 +142,7 @@ Full attribution: [`CREDITS.md`](CREDITS.md).
 
 ## Contributing
 
-Corrections and well-scoped improvements are welcome. Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) first. In short:
+Corrections and well-scoped improvements are welcome. Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) first. Security or private-data reports: see [`SECURITY.md`](SECURITY.md). In short:
 
 - keep source references pinned to Linux 7.3.8 unless you update them;
 - no personal data or absolute home paths;
