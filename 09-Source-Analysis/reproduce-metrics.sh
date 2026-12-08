@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
 # Reproduce the metrics used in Source-Analysis/01.
 # Usage: ./reproduce-metrics.sh /path/to/linux-7.3.8
 set -euo pipefail
