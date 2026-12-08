@@ -1,0 +1,213 @@
+{
+  "nodes": [
+    {
+      "id": "n00",
+      "type": "file",
+      "file": "00-Start-Here/Home.md",
+      "x": -260,
+      "y": -180,
+      "width": 520,
+      "height": 360,
+      "color": "6"
+    },
+    {
+      "id": "n01",
+      "type": "file",
+      "file": "00-Start-Here/How-to-Use-This-Vault.md",
+      "x": -1050,
+      "y": -520,
+      "width": 420,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "n02",
+      "type": "file",
+      "file": "01-Foundations/Foundations-MOC.md",
+      "x": -1050,
+      "y": -260,
+      "width": 420,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "n03",
+      "type": "file",
+      "file": "02-C/C-MOC.md",
+      "x": -1050,
+      "y": 0,
+      "width": 420,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "n04",
+      "type": "file",
+      "file": "03-CPP/Cpp-MOC.md",
+      "x": -1050,
+      "y": 260,
+      "width": 420,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "n05",
+      "type": "file",
+      "file": "04-Architecture/Architecture-MOC.md",
+      "x": -1050,
+      "y": 520,
+      "width": 420,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "n06",
+      "type": "file",
+      "file": "05-OS-Theory/OS-Theory-MOC.md",
+      "x": -1050,
+      "y": 780,
+      "width": 420,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "n07",
+      "type": "file",
+      "file": "06-Linux-Kernel/Kernel-MOC.md",
+      "x": 600,
+      "y": -520,
+      "width": 420,
+      "height": 200,
+      "color": "2"
+    },
+    {
+      "id": "n08",
+      "type": "file",
+      "file": "07-Low-Level-Tooling/Tooling-MOC.md",
+      "x": 600,
+      "y": -260,
+      "width": 420,
+      "height": 200,
+      "color": "2"
+    },
+    {
+      "id": "n09",
+      "type": "file",
+      "file": "08-Labs/Labs-MOC.md",
+      "x": 600,
+      "y": 0,
+      "width": 420,
+      "height": 200,
+      "color": "2"
+    },
+    {
+      "id": "n10",
+      "type": "file",
+      "file": "09-Source-Analysis/Source-Analysis-MOC.md",
+      "x": 600,
+      "y": 260,
+      "width": 420,
+      "height": 200,
+      "color": "2"
+    },
+    {
+      "id": "n11",
+      "type": "file",
+      "file": "10-Reference/Reference-MOC.md",
+      "x": 600,
+      "y": 520,
+      "width": 420,
+      "height": 200,
+      "color": "2"
+    },
+    {
+      "id": "t01",
+      "type": "text",
+      "x": -260,
+      "y": 260,
+      "width": 520,
+      "height": 180,
+      "text": "## How to use\n\nStart at **Home**, follow a track MOC, then do the matching lab. Source tours use real Linux **7.3.8** line numbers.",
+      "color": "5"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e01",
+      "fromNode": "n00",
+      "fromSide": "left",
+      "toNode": "n01",
+      "toSide": "right"
+    },
+    {
+      "id": "e02",
+      "fromNode": "n00",
+      "fromSide": "left",
+      "toNode": "n02",
+      "toSide": "right"
+    },
+    {
+      "id": "e03",
+      "fromNode": "n00",
+      "fromSide": "left",
+      "toNode": "n03",
+      "toSide": "right"
+    },
+    {
+      "id": "e04",
+      "fromNode": "n00",
+      "fromSide": "left",
+      "toNode": "n04",
+      "toSide": "right"
+    },
+    {
+      "id": "e05",
+      "fromNode": "n00",
+      "fromSide": "left",
+      "toNode": "n05",
+      "toSide": "right"
+    },
+    {
+      "id": "e06",
+      "fromNode": "n00",
+      "fromSide": "left",
+      "toNode": "n06",
+      "toSide": "right"
+    },
+    {
+      "id": "e07",
+      "fromNode": "n00",
+      "fromSide": "right",
+      "toNode": "n07",
+      "toSide": "left"
+    },
+    {
+      "id": "e08",
+      "fromNode": "n00",
+      "fromSide": "right",
+      "toNode": "n08",
+      "toSide": "left"
+    },
+    {
+      "id": "e09",
+      "fromNode": "n00",
+      "fromSide": "right",
+      "toNode": "n09",
+      "toSide": "left"
+    },
+    {
+      "id": "e10",
+      "fromNode": "n00",
+      "fromSide": "right",
+      "toNode": "n10",
+      "toSide": "left"
+    },
+    {
+      "id": "e11",
+      "fromNode": "n00",
+      "fromSide": "right",
+      "toNode": "n11",
+      "toSide": "left"
+    }
+  ]
+}

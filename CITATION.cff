@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this course or build on it, please cite it."
+title: "Linux Kernel & Low-Level Mastery"
+abstract: "A source-grounded Obsidian course from computer-science foundations through C, C++, computer architecture, operating systems, and the Linux 7.3.8 kernel, with hands-on labs and line-level source tours."
+authors:
+  - name: "blacxsnow"
+    website: "https://github.com/blacxsnow"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: "CC-BY-SA-4.0"
+repository-code: "https://github.com/blacxsnow/linux-kernel-low-level-mastery"
+url: "https://github.com/blacxsnow/linux-kernel-low-level-mastery"
+keywords:
+  - linux
+  - kernel
+  - operating-systems
+  - systems-programming
+  - c
+  - cpp
+  - computer-architecture
+  - low-level
+  - ebpf
+  - rust
+  - obsidian
+  - education

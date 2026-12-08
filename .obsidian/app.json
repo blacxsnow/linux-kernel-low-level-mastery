@@ -1,0 +1,12 @@
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "00-Start-Here",
+  "attachmentFolderPath": "99-Templates/attachments",
+  "showUnsupportedFiles": true,
+  "showLineNumber": true,
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "useMarkdownLinks": false,
+  "showInlineTitle": true
+}

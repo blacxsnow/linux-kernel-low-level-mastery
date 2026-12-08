@@ -1,0 +1,11 @@
+{
+  "accentColor": "#7c3aed",
+  "theme": "obsidian",
+  "baseFontSize": 16,
+  "cssTheme": "",
+  "interfaceFontFamily": "",
+  "textFontFamily": "Inter, ui-sans-serif, system-ui, sans-serif",
+  "monospaceFontFamily": "JetBrains Mono, Fira Code, ui-monospace, monospace",
+  "showViewHeader": true,
+  "showRibbon": true
+}
